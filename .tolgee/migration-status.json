@@ -1,0 +1,237 @@
+{
+  "src/components/InvoiceForm.js": {
+    "migrated": true,
+    "keys": [
+      {
+        "name": "current-date-label",
+        "description": "Label for the current date in the invoice form.",
+        "default": "Current Date:"
+      },
+      {
+        "name": "due-date-label",
+        "description": "Label for the due date field in the invoice form.",
+        "default": "Due Date:"
+      },
+      {
+        "name": "invoice-number-label",
+        "description": "Label for the invoice number field in the invoice form.",
+        "default": "Invoice Number:"
+      },
+      {
+        "name": "bill-to-label",
+        "description": "Label for the Bill to section in the invoice form.",
+        "default": "Bill to:"
+      },
+      {
+        "name": "bill-from-label",
+        "description": "Placeholder for the Bill to input field.",
+        "default": "Who is this invoice to?"
+      },
+      {
+        "name": "subtotal-label",
+        "description": "Placeholder for Email address input fields.",
+        "default": "Email address"
+      },
+      {
+        "name": "discount-label",
+        "description": "Placeholder for Billing address input fields.",
+        "default": "Billing address"
+      },
+      {
+        "name": "tax-label",
+        "description": "Label for the Bill from section in the invoice form.",
+        "default": "Bill from:"
+      },
+      {
+        "name": "total-label",
+        "description": "Placeholder for the Bill from input field.",
+        "default": "Who is this invoice from?"
+      },
+      {
+        "name": "notes-label",
+        "description": "Label for the Subtotal amount display.",
+        "default": "Subtotal:"
+      },
+      {
+        "name": "review-invoice-button",
+        "description": "Label for the Discount amount display.",
+        "default": "Discount:"
+      },
+      {
+        "name": "currency-label",
+        "description": "Label for the Tax amount display.",
+        "default": "Tax:"
+      },
+      {
+        "name": "tax-rate-label",
+        "description": "Label for the Total amount display.",
+        "default": "Total:"
+      },
+      {
+        "name": "discount-rate-label",
+        "description": "Label for the Notes section in the invoice form.",
+        "default": "Notes:"
+      },
+      {
+        "name": "",
+        "description": "Placeholder for the Notes input field.",
+        "default": "Thanks for your business!"
+      },
+      {
+        "name": "",
+        "description": "Text for the Review Invoice button.",
+        "default": "Review Invoice"
+      },
+      {
+        "name": "",
+        "description": "Label for the Currency selection options.",
+        "default": "Currency:"
+      },
+      {
+        "name": "",
+        "description": "Aria label for the change currency select box.",
+        "default": "Change Currency"
+      },
+      {
+        "name": "",
+        "description": "Label for the Tax rate input field.",
+        "default": "Tax rate:"
+      },
+      {
+        "name": "",
+        "description": "Placeholder for the tax rate input field.",
+        "default": "0.0"
+      },
+      {
+        "name": "",
+        "description": "Label for the Discount rate input field.",
+        "default": "Discount rate:"
+      },
+      {
+        "name": "",
+        "description": "Placeholder for the discount rate input field.",
+        "default": "0.0"
+      }
+    ]
+  },
+  "src/components/InvoiceItem.js": {
+    "migrated": true,
+    "keys": [
+      {
+        "name": "item-header",
+        "description": "Header for item column",
+        "default": "ITEM"
+      },
+      {
+        "name": "qty-header",
+        "description": "Header for quantity column",
+        "default": "QTY"
+      },
+      {
+        "name": "price-rate-header",
+        "description": "Header for price/rate column",
+        "default": "PRICE/RATE"
+      },
+      {
+        "name": "action-header",
+        "description": "Header for action column",
+        "default": "ACTION"
+      },
+      {
+        "name": "add-item-button",
+        "description": "Button text for adding a new item",
+        "default": "Add Item"
+      },
+      {
+        "name": "add-item-button",
+        "description": "Placeholder for item name input",
+        "default": "Item name"
+      },
+      {
+        "name": "",
+        "description": "Placeholder for item description input",
+        "default": "Item description"
+      }
+    ]
+  },
+  "src/components/InvoiceModal.js": {
+    "migrated": true,
+    "keys": [
+      {
+        "name": "invoice-number-label",
+        "description": "Label for the invoice number field in the invoice modal.",
+        "default": "Invoice #"
+      },
+      {
+        "name": "amount-due-label",
+        "description": "Label for the amount due fee in the invoice modal.",
+        "default": "Amount Due"
+      },
+      {
+        "name": "billed-to-label",
+        "description": "Label indicating to whom the invoice is billed.",
+        "default": "Billed to"
+      },
+      {
+        "name": "billed-from-label",
+        "description": "Label indicating from whom the invoice is billed.",
+        "default": "Billed From"
+      },
+      {
+        "name": "date-of-issue-label",
+        "description": "Label indicating the issue date of the invoice.",
+        "default": "Date Of Issue"
+      },
+      {
+        "name": "qty-label",
+        "description": "Label for the quantity column in the invoice item table.",
+        "default": "QTY"
+      },
+      {
+        "name": "description-label",
+        "description": "Label for the description column in the invoice item table.",
+        "default": "DESCRIPTION"
+      },
+      {
+        "name": "price-label",
+        "description": "Label for the price column in the invoice item table.",
+        "default": "PRICE"
+      },
+      {
+        "name": "amount-label",
+        "description": "Label for the amount column in the invoice item table.",
+        "default": "AMOUNT"
+      },
+      {
+        "name": "subtotal-label",
+        "description": "Label for the subtotal field in the invoice summary table.",
+        "default": "SUBTOTAL"
+      },
+      {
+        "name": "subtotal-label",
+        "description": "Label for the tax field in the invoice summary table.",
+        "default": "TAX"
+      },
+      {
+        "name": "tax-label",
+        "description": "Label for the discount field in the invoice summary table.",
+        "default": "DISCOUNT"
+      },
+      {
+        "name": "tax-label",
+        "description": "Label for the total field in the invoice summary table.",
+        "default": "TOTAL"
+      },
+      {
+        "name": "discount-label",
+        "description": "Text for the button that sends the invoice.",
+        "default": "Send Invoice"
+      },
+      {
+        "name": "discount-label",
+        "description": "Text for the button that downloads a copy of the invoice.",
+        "default": "Download Copy"
+      }
+    ]
+  }
+}

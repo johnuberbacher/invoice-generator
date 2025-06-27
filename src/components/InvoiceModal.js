@@ -7,7 +7,8 @@ import Table from 'react-bootstrap/Table';
 import Modal from 'react-bootstrap/Modal';
 import { BiPaperPlane, BiCloudDownload } from "react-icons/bi";
 import html2canvas from 'html2canvas';
-import jsPDF from 'jspdf'
+import jsPDF from 'jspdf';
+import { T, useTranslate } from '@tolgee/react';
 
 function GenerateInvoice() {
   html2canvas(document.querySelector("#invoiceCapture")).then((canvas) => {
@@ -31,6 +32,7 @@ class InvoiceModal extends React.Component {
     super(props);
   }
   render() {
+    const { t } = useTranslate();
     return(
       <div>
         <Modal show={this.props.showModal} onHide={this.props.closeModal} size="lg" centered>
@@ -39,40 +41,49 @@ class InvoiceModal extends React.Component {
               <div className="w-100">
                 <h4 className="fw-bold my-2">{this.props.info.billFrom||'John Uberbacher'}</h4>
                 <h6 className="fw-bold text-secondary mb-1">
-                  Invoice #: {this.props.info.invoiceNumber||''}
+                  
+<T keyName="invoice-number-label" />: {this.props.info.invoiceNumber||''}
                 </h6>
               </div>
               <div className="text-end ms-4">
-                <h6 className="fw-bold mt-1 mb-2">Amount&nbsp;Due:</h6>
+                <h6 className="fw-bold mt-1 mb-2">
+<T keyName="amount-due-label" />:&nbsp;</h6>
                 <h5 className="fw-bold text-secondary"> {this.props.currency} {this.props.total}</h5>
               </div>
             </div>
             <div className="p-4">
               <Row className="mb-4">
                 <Col md={4}>
-                  <div className="fw-bold">Billed to:</div>
+                  <div className="fw-bold">
+<T keyName="billed-to-label" />:</div>
                   <div>{this.props.info.billTo||''}</div>
                   <div>{this.props.info.billToAddress||''}</div>
                   <div>{this.props.info.billToEmail||''}</div>
                 </Col>
                 <Col md={4}>
-                  <div className="fw-bold">Billed From:</div>
+                  <div className="fw-bold">
+<T keyName="billed-from-label" />:</div>
                   <div>{this.props.info.billFrom||''}</div>
                   <div>{this.props.info.billFromAddress||''}</div>
                   <div>{this.props.info.billFromEmail||''}</div>
                 </Col>
                 <Col md={4}>
-                  <div className="fw-bold mt-2">Date Of Issue:</div>
+                  <div className="fw-bold mt-2">
+<T keyName="date-of-issue-label" />:</div>
                   <div>{this.props.info.dateOfIssue||''}</div>
                 </Col>
               </Row>
               <Table className="mb-0">
                 <thead>
                   <tr>
-                    <th>QTY</th>
-                    <th>DESCRIPTION</th>
-                    <th className="text-end">PRICE</th>
-                    <th className="text-end">AMOUNT</th>
+                    <th>
+<T keyName="qty-label" /></th>
+                    <th>
+<T keyName="description-label" /></th>
+                    <th className="text-end">
+<T keyName="price-label" /></th>
+                    <th className="text-end">
+<T keyName="amount-label" /></th>
                   </tr>
                 </thead>
                 <tbody>
@@ -101,26 +112,30 @@ class InvoiceModal extends React.Component {
                   </tr>
                   <tr className="text-end">
                     <td></td>
-                    <td className="fw-bold" style={{width: '100px'}}>SUBTOTAL</td>
+                    <td className="fw-bold" style={{width: '100px'}}>
+<T keyName="subtotal-label" /></td>
                     <td className="text-end" style={{width: '100px'}}>{this.props.currency} {this.props.subTotal}</td>
                   </tr>
-                  {this.props.taxAmmount != 0.00 &&
+                  {this.props.taxAmmount !== 0.00 &&
                     <tr className="text-end">
                       <td></td>
-                      <td className="fw-bold" style={{width: '100px'}}>TAX</td>
+                      <td className="fw-bold" style={{width: '100px'}}>
+<T keyName="tax-label" /></td>
                       <td className="text-end" style={{width: '100px'}}>{this.props.currency} {this.props.taxAmmount}</td>
                     </tr>
                   }
-                  {this.props.discountAmmount != 0.00 &&
+                  {this.props.discountAmmount !== 0.00 &&
                     <tr className="text-end">
                       <td></td>
-                      <td className="fw-bold" style={{width: '100px'}}>DISCOUNT</td>
+                      <td className="fw-bold" style={{width: '100px'}}>
+<T keyName="discount-label" /></td>
                       <td className="text-end" style={{width: '100px'}}>{this.props.currency} {this.props.discountAmmount}</td>
                     </tr>
                   }
                   <tr className="text-end">
                     <td></td>
-                    <td className="fw-bold" style={{width: '100px'}}>TOTAL</td>
+                    <td className="fw-bold" style={{width: '100px'}}>
+<T keyName="total-label" /></td>
                     <td className="text-end" style={{width: '100px'}}>{this.props.currency} {this.props.total}</td>
                   </tr>
                 </tbody>
@@ -135,13 +150,15 @@ class InvoiceModal extends React.Component {
             <Row>
               <Col md={6}>
                 <Button variant="primary" className="d-block w-100" onClick={GenerateInvoice}>
-                  <BiPaperPlane style={{width: '15px', height: '15px', marginTop: '-3px'}} className="me-2"/>Send Invoice
+                  <BiPaperPlane style={{width: '15px', height: '15px', marginTop: '-3px'}} className="me-2"/>
+<T keyName="send-invoice-button" />
                 </Button>
               </Col>
               <Col md={6}>
                 <Button variant="outline-primary" className="d-block w-100 mt-3 mt-md-0" onClick={GenerateInvoice}>
                   <BiCloudDownload style={{width: '16px', height: '16px', marginTop: '-3px'}} className="me-2"/>
-                  Download Copy
+                  
+<T keyName="download-copy-button" />
                 </Button>
               </Col>
             </Row>
