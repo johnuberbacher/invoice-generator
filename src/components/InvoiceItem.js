@@ -4,6 +4,7 @@ import Table from 'react-bootstrap/Table';
 import Button from 'react-bootstrap/Button';
 import { BiTrash } from "react-icons/bi";
 import EditableField from './EditableField';
+import { T, useTranslate } from '@tolgee/react';
 
 class InvoiceItem extends React.Component {
   render() {
@@ -20,17 +21,22 @@ class InvoiceItem extends React.Component {
         <Table>
           <thead>
             <tr>
-              <th>ITEM</th>
-              <th>QTY</th>
-              <th>PRICE/RATE</th>
-              <th className="text-center">ACTION</th>
+              <th>
+<T keyName="item-header" /></th>
+              <th>
+<T keyName="qty-header" /></th>
+              <th>
+<T keyName="price-rate-header" /></th>
+              <th className="text-center">
+<T keyName="action-header" /></th>
             </tr>
           </thead>
           <tbody>
             {itemTable}
           </tbody>
         </Table>
-        <Button className="fw-bold" onClick={this.props.onRowAdd}>Add Item</Button>
+        <Button className="fw-bold" onClick={this.props.onRowAdd}>
+<T keyName="add-item-button" /></Button>
       </div>
     );
 
@@ -42,6 +48,7 @@ class ItemRow extends React.Component {
     this.props.onDelEvent(this.props.item);
   }
   render() {
+    const { t } = useTranslate();
     return (
       <tr>
         <td style={{width: '100%'}}>
@@ -50,7 +57,8 @@ class ItemRow extends React.Component {
             cellData={{
             type: "text",
             name: "name",
-            placeholder: "Item name",
+            placeholder: 
+t('item-name-placeholder'),
             value: this.props.item.name,
             id: this.props.item.id,
           }}/>
@@ -59,7 +67,8 @@ class ItemRow extends React.Component {
             cellData={{
             type: "text",
             name: "description",
-            placeholder: "Item description",
+            placeholder: 
+t('item-description-placeholder'),
             value: this.props.item.description,
             id: this.props.item.id
           }}/>
